@@ -1,0 +1,6 @@
+texto = str(input('Digite o seu nome completo: ')).strip()
+print('Analisando seu texto...')
+print(f'Seu nome em maiúscula é {texto.upper()}')
+print(f'Seu nome em minúscula é {texto.lower()}')
+print(f'Seu nome tem {len(texto)} letras')
+print(f'Seu primeiro nome tem {texto.find(' ')} letras')
